@@ -64,6 +64,9 @@ terintegrasi yang menyatukan siklus penuh administrasi kantor:
   <em>Tampilan antarmuka utama E-DELEGASI — dashboard, surat, disposisi, delegasi, dan tugas.</em>
 </div>
 
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/dikrey/e-delegasi?utm_source=readme&utm_medium=badge)
+
 ---
 
 ## 🧭 Daftar Isi
