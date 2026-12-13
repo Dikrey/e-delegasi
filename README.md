@@ -65,7 +65,7 @@ terintegrasi yang menyatukan siklus penuh administrasi kantor:
 </div>
 
 
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/dikrey/e-delegasi?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of dikrey/e-delegasi](https://gitdiagram.com/dikrey/e-delegasi/diagram.png)](https://gitdiagram.com/dikrey/e-delegasi?utm_source=readme&utm_medium=picture)
 
 ---
 
